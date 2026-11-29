@@ -5,9 +5,10 @@ for (var i = 0; i<2; i++ ) {image1[i] = new Image();}
 image1[0].src = "Archives 2026-2027/Tournois/Regionale Ronde 1.jpg";
 image1[1].src = "Archives 2026-2027/Tournois/Regionale Ronde 2.jpg";
 
-for (var i = 0; i<2; i++ ) {image2[i] = new Image();}
+for (var i = 0; i<3; i++ ) {image2[i] = new Image();}
 image2[0].src = "Archives 2026-2027/Tournois/Criterium Ronde 1.jpg";
 image2[1].src = "Archives 2026-2027/Tournois/Criterium Ronde 2.jpg";
+image2[2].src = "Archives 2026-2027/Tournois/Criterium Ronde 4.jpg";
 
 //duree de changement d'images
 delaiImage1 = 3.;var numeroImage1 = 1;
@@ -41,7 +42,7 @@ function incrementationImage2() {
 	if (!pauseImage2) {
 		changePhoto2(numeroImage2);
 		numeroImage2++;
-		if (numeroImage2 == 2) {
+		if (numeroImage2 == 3) {
 			numeroImage2 = 0;
 		}	
 	}
