@@ -1,10 +1,11 @@
 //chargement des images du dernier événement et de l'avant-dernier évenement
 var image1 = new Array();var image2 = new Array();
 
-for (var i = 0; i<3; i++ ) {image1[i] = new Image();}
+for (var i = 0; i<4; i++ ) {image1[i] = new Image();}
 image1[0].src = "Tournois/Regionale Ronde 1.jpg";
 image1[1].src = "Tournois/Regionale Ronde 2.jpg";
 image1[2].src = "Tournois/Regionale Ronde 3.jpg";
+image1[3].src = "Tournois/Regionale Ronde 4.jpg";
 
 for (var i = 0; i<3; i++ ) {image2[i] = new Image();}
 image2[0].src = "Tournois/Criterium Ronde 1.jpg";
@@ -28,7 +29,7 @@ function incrementationImage1() {
 	if (!pauseImage1) {
 		changePhoto1(numeroImage1);
 		numeroImage1++;
-		if (numeroImage1 == 3) {
+		if (numeroImage1 == 4) {
 			numeroImage1 = 0;
 		}
 	}
