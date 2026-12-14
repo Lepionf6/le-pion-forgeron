@@ -151,7 +151,14 @@
         padding: 0 0 8px 0;
     }
 
-    .grille-fenetre {
+    .grille-fenetre-1{
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        align-items: start;
+    }
+
+    .grille-fenetre-2{
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         width: 100%;
@@ -204,7 +211,8 @@
         .corps { grid-template-columns: 100px 2px 2px 2px minmax(0, 1fr); }
         .menu .bouton-standard { width: 88px; }
         .menu .bouton-page { width: 95px ; }
-        .grille-fenetre { grid-template-columns: 1fr; }
+        .grille-fenetre-1 { grid-template-columns: 1fr; }
+        .grille-fenetre-2 { grid-template-columns: 1fr; }
         .case-fenetre-1 img {max-width: 100%;}
         .case-fenetre-1:nth-child(3n+2),
         .case-fenetre-1:nth-child(3n+3) {
@@ -266,7 +274,7 @@
         </a>
 
         <a class="Tournois" href="Tournois.html" onmouseout="changeBouton2(2)" onmouseover="changeBouton2(2)">
-            <img class="bouton-page" src="Boutons/tournois2.jpg" alt="Tournoi officiel" >
+            <img class="bouton-page" src="Boutons/tournois4.jpg" alt="Tournoi officiel" >
         </a>
 
         <a class="Evenements" href="Evenements.html" onmouseout="changeBouton1(3)" onmouseover="changeBouton2(3)">
@@ -297,26 +305,35 @@
     <div class="separateur-dore-vertical"></div>
 
     <section class="fenetre" aria-label="Résultats des tournois">
-        <div class="grille-fenetre">
+        <div class="grille-fenetre-1">
             <div class="case-fenetre-1">
-                <img src="Archives 2026-2027/Tournois/Regionale Ronde 1.jpg" alt="Calendrier Régionale">
+                <img src="Archives 2026-2027/Tournois/Regionale Ronde 1.jpg" alt="Ronde Régionale">
             </div>
             <div class="case-fenetre-1">
-                <img src="Archives 2026-2027/Tournois/Criterium Ronde 1.jpg" alt="Calendrier Critérium">
+                <img src="Archives 2026-2027/Tournois/Criterium Ronde 1.jpg" alt="Ronde Critérium">
             </div>
-            <div class="case-fenetre-2">
-                <img src="Archives 2026-2027/Tournois/Tournoi5.jpg" alt="Résultat tournoi">
-            </div>
-
-           <div class="case-fenetre-1">
+            <div class="case-fenetre-1">
                 <img src="Archives 2026-2027/Tournois/Resultats Regionale.jpg" alt="Résultats Régionale">
             </div>
             <div class="case-fenetre-1">
                 <img src="Archives 2026-2027/Tournois/Resultats Criterium.jpg" alt="Résultats Critérium">
             </div>
+        </div>
+
+	<div class="filet-dore"></div>
+	<div class="espace-fin"></div>
+	<div class="filet-dore"></div>
+
+        <div class="grille-fenetre-2">
+            <div class="case-fenetre-2">
+                <img src="Archives 2026-2027/Tournois/Tournoi6.jpg" alt="Résultat tournoi">
+            </div>   
+            <div class="case-fenetre-2">
+                <img src="Archives 2026-2027/Tournois/Tournoi5.jpg" alt="Résultat tournoi">
+            </div>
             <div class="case-fenetre-2">
                 <img src="Archives 2026-2027/Tournois/Tournoi4.jpg" alt="Résultat tournoi">
-            </div>   
+            </div>
 
             <div class="case-fenetre-2">
                 <img src="Archives 2026-2027/Tournois/Tournoi3.jpg" alt="Résultat tournoi">
@@ -327,6 +344,7 @@
             <div class="case-fenetre-2">
                 <img src="Archives 2026-2027/Tournois/Tournoi1.jpg" alt="Résultat tournoi">
             </div>
+	</div>
 
     </section>
 </main>

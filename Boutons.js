@@ -4,7 +4,7 @@ var bouton1 = new Array();var bouton2 = new Array();
 
 for (var i = 0; i<7; i++ ) {bouton1[i] = new Image();}
 bouton1[0].src = "Boutons/presentation1.jpg";
-bouton1[1].src = "Boutons/tournois1.jpg";
+bouton1[1].src = "Boutons/tournois3.jpg";
 bouton1[2].src = "Boutons/evenements1.jpg";
 bouton1[3].src = "Boutons/liens1.jpg";
 bouton1[4].src = "Boutons/tarifs1.jpg";
@@ -14,7 +14,7 @@ bouton1[6].src = "Boutons/mentions1.jpg";
 
 for (var i = 0; i<7; i++ ) {bouton2[i] = new Image();}
 bouton2[0].src = "Boutons/presentation2.jpg";
-bouton2[1].src = "Boutons/tournois2.jpg";
+bouton2[1].src = "Boutons/tournois4.jpg";
 bouton2[2].src = "Boutons/evenements2.jpg";
 bouton2[3].src = "Boutons/liens2.jpg";
 bouton2[4].src = "Boutons/tarifs2.jpg";
