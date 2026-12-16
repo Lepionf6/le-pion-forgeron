@@ -27,7 +27,7 @@ var pauseImage2 = false;
 
 //changement des photos des événements
 function changePhoto1(photo){
-	document.images[15].src = image1[photo].src;
+	document.images[16].src = image1[photo].src;
 }
 
 function incrementationImage1() {
@@ -42,7 +42,7 @@ function incrementationImage1() {
 }
 
 function changePhoto2(photo){
-	document.images[17].src = image2[photo].src;
+	document.images[18].src = image2[photo].src;
 }
 
 function incrementationImage2() {
@@ -58,19 +58,19 @@ function incrementationImage2() {
 
 
 // Pause / reprise au passage de la souris
-document.images[15].onmouseover = function() {
+document.images[16].onmouseover = function() {
     pauseImage1 = true;
 };
 
-document.images[15].onmouseout = function() {
+document.images[16].onmouseout = function() {
         pauseImage1 = false;
 };
 
-document.images[17].onmouseover = function() {
+document.images[18].onmouseover = function() {
     pauseImage2 = true;
 };
 
-document.images[17].onmouseout = function() {
+document.images[18].onmouseout = function() {
         pauseImage2 = false;
 };
 
