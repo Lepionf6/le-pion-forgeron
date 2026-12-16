@@ -1,4 +1,4 @@
-//chargement des images du dernier événement et de l'avant-dernier évenement
+//chargement des images
 var image1 = new Array();var image2 = new Array();
 
 for (var i = 0; i<3; i++ ) {image1[i] = new Image();}
@@ -22,7 +22,7 @@ var pauseImage1 = false;
 
 //changement des photos des événements
 function changePhoto1(photo){
-	document.images[16].src = image1[photo].src;
+	document.images[17].src = image1[photo].src;
 }
 
 function incrementationImage1() {
@@ -52,15 +52,15 @@ function incrementationImage1() {
 //}
 
 // Pause / reprise au passage de la souris
-document.images[16].onmouseover = function() {
+document.images[17].onmouseover = function() {
     pauseImage1 = true;
 };
 
-document.images[16].onmouseout = function() {
+document.images[17].onmouseout = function() {
     pauseImage1 = false;
 };
 
-//document.images[16].onmouseover = function() {
+//document.images[17].onmouseover = function() {
 //    pauseImage2 = true;
 //};
 
